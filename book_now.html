@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event Booking Page</title>
+  <link rel="stylesheet" href="book.css">
+  <script src="book.js " defer></script>
+
+</head>
+
+<body>
+
+  <div class="container">
+    <div class="left">
+      <img src="https://static.vecteezy.com/system/resources/previews/008/559/039/non_2x/book-now-button-book-now-text-web-template-modern-web-banner-template-vector.jpg" alt="Logo">
+      <p>Welcome! Please fill out the form to book our Event Services.</p>
+    </div>
+
+    <div class="right">
+      <div class="form">
+        <h2>Book Now</h2>
+
+        <form id="BookForm">
+          <input type="text" name="fullname" placeholder="Full Name">
+          <input type="email" name="email" placeholder="Email Address">
+          <input type="text" name="phone" placeholder="Phone">
+          <input type="date" name="date" >
+          
+        <label for="event_name">Select Event</label>
+        <select id="event_name" name="event_name" >
+            <option value="">-- Choose Event --</option>
+            <option >Wedding & Event Decorations</option>
+            <option >Destination Weddings</option>
+            <option >Entertainment & Artist Management</option>
+            <option >Invitaions & Wedding Stationery</option>
+        </select>
+          <textarea name="message" placeholder="Additional Message"></textarea>
+
+          <button type="submit" class="real-btn">Book Now</button>
+        </form>
+         
+
+        <div id="popupMsg"></div>
+      </div>
+    </div>
+  </div>
+
+
+
+</body>
+</html>
